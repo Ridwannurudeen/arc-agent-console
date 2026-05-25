@@ -1,5 +1,12 @@
 # Arc Agent Console
 
+[![chain: Arc testnet 5042002](https://img.shields.io/badge/chain-Arc%20testnet%205042002-7c9eff)](https://docs.arc.io)
+[![x402 v2](https://img.shields.io/badge/x402-v2%20client%2Bfacilitator-4ade80)](https://github.com/coinbase/x402)
+[![ERC-4337 session keys](https://img.shields.io/badge/ERC--4337-ZeroDev%20Kernel%20session%20keys-fbbf24)](https://docs.zerodev.app)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15-000000)](https://nextjs.org)
+
+**Live demo:** https://arc-console.gudman.xyz
+
 A **React / Next.js + wagmi / viem** frontend that wires two agent-economy rails onto
 **Arc testnet** (chainId `5042002`), on top of the **live Arc primitives** already
 deployed by [Forum](https://forum.gudman.xyz) — no new contracts:
