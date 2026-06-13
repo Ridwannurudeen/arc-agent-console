@@ -2,6 +2,7 @@
   "name": "arc-agent-console",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "React/Next + wagmi/viem console for autonomous agents on Arc: x402 pay-per-call + ERC-4337 session keys on top of Forum's live Arc primitives.",
   "scripts": {
     "dev": "next dev",
